@@ -1,0 +1,19 @@
+{
+  "source": "online-event-management-system-main_2.zip",
+  "capabilities": [
+    {"capability":"application_code","source":"React/TanStack website in uploaded ZIP","outcome":"Rebuild as a runnable Java 17+ Spring Boot MVC, Thymeleaf, Spring Data JPA, and MySQL application; keep the hosted React preview as a demo","status":"in_progress","next_action":"Implement and validate the Java source archive"},
+    {"capability":"schema","source":"No database schema or database client found","outcome":"Create MySQL/JPA entities for events, users, and bookings","status":"in_progress","next_action":"Implement schema through JPA entities and seed the six bundled sample events"},
+    {"capability":"records","source":"Six sample events are embedded in source; login and booking state use browser localStorage; no external record export attached","outcome":"Seed sample events; there is no centralized source database or export of browser-local user/ticket records","status":"pending","next_action":"Verify seeded events; ask for any separately retained records after preview"},
+    {"capability":"auth_identities","source":"Demo sign-in stores a name and email in browser localStorage; no server-managed identities","outcome":"Add new Java-side registration and sign-in; no existing accounts are available to import","status":"in_progress","next_action":"Implement and verify secure password-based account flows"},
+    {"capability":"authorization","source":"No source roles; demo ticket state is browser-local","outcome":"Restrict booking access and ticket views to the signed-in account","status":"in_progress","next_action":"Implement account-scoped access and verify it"},
+    {"capability":"uploaded_file_bytes","source":"Four bundled event image files; no user-uploaded file store","outcome":"Include the four bundled images as static assets in the Java app","status":"in_progress","next_action":"Package and verify each event image"},
+    {"capability":"external_providers","source":"No external provider integrations detected","outcome":"None to preserve or reconnect","status":"not_present","next_action":"None"},
+    {"capability":"public_endpoints","source":"No application API endpoints detected","outcome":"Recreate the user-facing pages as Spring MVC routes; no external caller contract exists","status":"not_present","next_action":"None"},
+    {"capability":"callbacks","source":"No external callbacks detected","outcome":"None to preserve","status":"not_present","next_action":"None"},
+    {"capability":"webhooks","source":"No webhooks detected","outcome":"None to preserve","status":"not_present","next_action":"None"},
+    {"capability":"schedules","source":"No scheduled tasks detected","outcome":"None to preserve","status":"not_present","next_action":"None"},
+    {"capability":"secrets","source":"No environment variable names or provider credentials detected","outcome":"Use externalized MySQL configuration with safe local defaults; no source secrets to migrate","status":"not_present","next_action":"None"},
+    {"capability":"cutover","source":"Uploaded ZIP contains a demo website and no production deployment details","outcome":"Deliver the Java application separately; hosted React preview remains a demo and no live traffic cutover is performed","status":"pending","next_action":"User runs the Java app with their MySQL instance if deployment is desired"},
+    {"capability":"verification","source":"No Java project was included in the ZIP","outcome":"Verify archive contents, Maven configuration, app routes, and booking rules; runtime verification depends on available Java/Maven/MySQL","status":"pending","next_action":"Run available checks and document any environment limitation"}
+  ]
+}

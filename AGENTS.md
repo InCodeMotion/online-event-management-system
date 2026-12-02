@@ -13,4 +13,4 @@
 - Do not rewrite published Git history; force-pushes or rebasing/amending/squashing published commits can discard collaborators' history.
 
 ## Project structure
-- Keep the React preview as a demo client and deliver the required Java/Spring Boot/JDBC backend as a separate runnable source archive; this preserves the requested Java stack without pretending the hosted preview runs Java.
+- Keep the React preview as a demo client and deliver the requested Java/Spring Boot MVC application as a separate runnable source archive; use Thymeleaf, Spring Data JPA, and MySQL because the hosted preview does not run Java.
